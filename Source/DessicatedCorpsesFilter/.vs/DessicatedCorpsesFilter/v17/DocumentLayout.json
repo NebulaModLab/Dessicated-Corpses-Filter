@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\Dessicated Corpses Filter\\Source\\DessicatedCorpsesFilter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{50547E61-A261-448B-B3A2-587C9E2E4CB1}|DessicatedCorpsesFilter\\DessicatedCorpsesFilter.csproj|g:\\steamlibrary\\steamapps\\common\\rimworld\\mods\\dessicated corpses filter\\source\\dessicatedcorpsesfilter\\dessicatedcorpsesfilter\\dessicatedcorpsesfiltermod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50547E61-A261-448B-B3A2-587C9E2E4CB1}|DessicatedCorpsesFilter\\DessicatedCorpsesFilter.csproj|solutionrelative:dessicatedcorpsesfilter\\dessicatedcorpsesfiltermod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DessicatedCorpsesFilterMod.cs",
+              "DocumentMoniker": "G:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\Dessicated Corpses Filter\\Source\\DessicatedCorpsesFilter\\DessicatedCorpsesFilter\\DessicatedCorpsesFilterMod.cs",
+              "RelativeDocumentMoniker": "DessicatedCorpsesFilter\\DessicatedCorpsesFilterMod.cs",
+              "ToolTip": "G:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\Dessicated Corpses Filter\\Source\\DessicatedCorpsesFilter\\DessicatedCorpsesFilter\\DessicatedCorpsesFilterMod.cs",
+              "RelativeToolTip": "DessicatedCorpsesFilter\\DessicatedCorpsesFilterMod.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwBgAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T16:10:23.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
