@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<HugsLib.UpdateFeatureDef ParentName="UpdateFeatureBase">
+		<defName>DessicatedCorpsesFilter_1_0_0</defName>
+		<assemblyVersion>1.0.0</assemblyVersion>
+		<content>Initial release for Rimworld 1.6</content>
+		<linkUrl></linkUrl>
+	</HugsLib.UpdateFeatureDef>
+</Defs>

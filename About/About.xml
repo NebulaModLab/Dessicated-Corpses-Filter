@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>[PN] Dessicated Corpses Filter</name> <!-- The name of your mod in the mod list -->
+    <author>Purple Nebula</author>
+    <supportedVersions> <!-- the version(s) your mod supports -->
+        <li>1.6</li>
+    </supportedVersions>
+    <packageId>purplenebula.DessicatedCorpsesFilter</packageId> <!-- a unique identifier for your mod. Must contain only a-z and periods, no spaces. -->
+    <description>
+Tired of dessicated corpses (skeletons) taking up space in your fridges, freezers, or other storage you do not wish them in? Done trying to get rid of them but failing with existing filters?
+
+Introducing filters for dissected corpses, this is no longer an issue! Gone are the days of skeleton ridden fridges and freezers, allowing you to not only forbid dissected corpses from them, but also making it so a dedicated storage or stockpile does allow the remains.
+    </description>
+</ModMetaData>

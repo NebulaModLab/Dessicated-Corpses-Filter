@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<SpecialThingFilterDef>
+		<defName>AllowDessicated</defName>
+		<label>Allow dessicated corpses</label>
+		<description>Allow corpses that have the dessicated state.</description>
+		<parentCategory>Corpses</parentCategory>
+		<allowedByDefault>true</allowedByDefault>
+		<saveKey>AllowDessicatedCorpses</saveKey>
+		<workerClass>DessicatedCorpsesFilter.SpecialThingFilterWorker_IsDessicated</workerClass>
+	</SpecialThingFilterDef>
+	
+	<SpecialThingFilterDef>
+		<defName>AllowNonDessicated</defName>
+		<label>Allow non dessicated corpses</label>
+		<description>Allow corpses that do not have the dessicated state.</description>
+		<parentCategory>Corpses</parentCategory>
+		<allowedByDefault>true</allowedByDefault>
+		<saveKey>AllowNonDessicatedCorpses</saveKey>
+		<workerClass>DessicatedCorpsesFilter.SpecialThingFilterWorker_IsNotDessicated</workerClass>
+	</SpecialThingFilterDef>
+</Defs>
